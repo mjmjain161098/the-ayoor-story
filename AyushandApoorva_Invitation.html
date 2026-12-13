@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ayush (Mayank) weds Apoorva | शुभ विवाह · #TheAyoorStory</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Devanagari:wght@400;500&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#fbf7f1;
+  --ink:#3b2a2e;
+  --wine:#8c1d3b;
+  --wine-deep:#5a0f24;
+  --gold:#b48a4a;
+  --gold-light:#e8c79a;
+  --soft:#efe3d6;
+  --ease:cubic-bezier(.22,.8,.24,1);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{
+  margin:0;
+  background:var(--paper);
+  background-image:radial-gradient(#b48a4a12 1px,transparent 1px);
+  background-size:22px 22px;
+  color:var(--ink);
+  font-family:Jost,sans-serif;
+  font-weight:300;
+  text-align:center;
+  overflow-x:hidden;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+body.lock{overflow:hidden;height:100vh}
+.serif,h1,h2,h3{font-family:"Cormorant Garamond","Noto Serif Devanagari",serif;font-weight:400}
+.dv{font-family:"Noto Serif Devanagari",serif}
+.eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+section{padding:70px 22px 30px;max-width:480px;margin:auto}
+h2{font-size:38px;margin:8px 0 22px;color:var(--wine);line-height:1.1}
+
+/* Reveal Animation */
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+/* Buttons */
+.btn{
+  font:400 12px Jost;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  background:linear-gradient(135deg,#9e2243,var(--wine));
+  color:#fff;
+  border:0;
+  padding:14px 24px;
+  border-radius:40px;
+  text-decoration:none;
+  display:inline-block;
+  margin:5px;
+  cursor:pointer;
+  transition:transform .3s var(--ease),box-shadow .3s;
+  box-shadow:0 8px 20px #8c1d3b33;
+}
+.btn:active{transform:scale(.96)}
+.btn.o{background:#fff9;color:var(--wine);border:1px solid var(--wine);box-shadow:none}
+
+/* Hashtag & Instagram Pill Badges */
+.tag-pill,.ig-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  margin:6px 4px;
+  padding:7px 18px;
+  border-radius:999px;
+  border:1px solid #c9a96a88;
+  background:linear-gradient(135deg,#fffdf9,#f7ead8);
+  color:var(--wine);
+  font:500 14px "Cormorant Garamond",serif;
+  letter-spacing:.1em;
+  text-decoration:none;
+  box-shadow:0 4px 14px #b48a4a1f;
+  cursor:pointer;
+  transition:transform .25s var(--ease),box-shadow .25s,background .25s;
+}
+.tag-pill:hover,.ig-pill:hover{transform:translateY(-1px);box-shadow:0 6px 18px #b48a4a33}
+.tag-pill:active,.ig-pill:active{transform:scale(.97)}
+.tag-pill i{font-style:normal;color:var(--gold);font-size:10px}
+.ig-pill{background:linear-gradient(135deg,#fff,#fdf2f5);border-color:#8c1d3b44}
+.ig-pill svg{width:15px;height:15px;stroke:var(--wine);fill:none;stroke-width:1.8;flex-shrink:0}
+
+/* Envelope Cover */
+#cover{
+  position:fixed;inset:0;z-index:60;
+  display:block;
+  background:#2a0a12;
+  perspective:1500px;
+  overflow:hidden;
+  cursor:pointer;
+  transition:opacity 1.5s ease,visibility 0s 1.5s;
+}
+#cover.gone{opacity:0;visibility:hidden}
+.lt2{
+  position:absolute;inset:0;z-index:1;
+  background:radial-gradient(circle at 50% 50%,#fffdf0 0,#ffe7a8 26%,#f0b457 58%,#a8541c 100%);
+  opacity:0;transform:scale(.55);
+  transition:opacity 1.1s ease .5s,transform 2.4s var(--ease) .5s;
+}
+#cover.open .lt2{opacity:1;transform:scale(1.3)}
+.fl{position:absolute;inset:0;z-index:2;transition:transform 1.5s var(--ease),opacity 1.1s ease;will-change:transform,opacity}
+.fl:before{
+  content:"";position:absolute;inset:0;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cpath d='M32 8c9 8 9 17 0 25c-9-8-9-17 0-25zM32 34c9 8 9 17 0 25c-9-8-9-17 0-25zM7 32c8-9 17-9 25 0c-8 9-17 9-25 0zM33 32c8-9 17-9 25 0c-8 9-17 9-25 0z' fill='none' stroke='%23e8b66a' stroke-width='1.1'/%3E%3C/svg%3E");
+  opacity:0;animation:orn 2.6s ease .6s forwards;
+}
+@keyframes orn{to{opacity:.5}}
+.fl.t{clip-path:polygon(0 0,100% 0,50% 50.4%);background:linear-gradient(#6a1d2d,#4e1421);transform-origin:50% 0;z-index:3}
+.fl.l{clip-path:polygon(0 0,50.4% 50%,0 100%);background:#3a0f1a}
+.fl.r{clip-path:polygon(100% 0,100% 100%,49.6% 50%);background:#3a0f1a}
+.fl.b{clip-path:polygon(0 100%,50% 49.6%,100% 100%);background:#45131e}
+#cover.open .fl.t{transform:rotateX(180deg);opacity:0;transition:transform 1.7s var(--ease) .35s,opacity .5s ease 1.3s}
+#cover.open .fl.l{transform:translateX(-105%);opacity:0;transition-delay:1.1s}
+#cover.open .fl.r{transform:translateX(105%);opacity:0;transition-delay:1.1s}
+#cover.open .fl.b{transform:translateY(105%);opacity:0;transition-delay:1.1s}
+.xl{position:absolute;inset:0;width:100%;height:100%;z-index:4;pointer-events:none;transition:opacity .6s}
+#cover.open .xl{opacity:0}
+.sl2{
+  position:absolute;left:50%;top:50%;width:92px;height:92px;margin:-46px;border-radius:50%;z-index:6;
+  background:radial-gradient(circle at 35% 30%,#fff3e6,#efcfb8 55%,#d6ac92);
+  box-shadow:inset 0 0 0 5px #fff6,inset 0 0 0 8px #c9957a55,0 10px 24px #000b;
+  display:flex;align-items:center;justify-content:center;gap:1px;
+  font:400 34px "Pinyon Script",cursive;color:#8c1d3b;
+  animation:br 2.8s ease-in-out infinite;
+  transition:transform .8s var(--ease),opacity .7s;
+}
+.sl2:before{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid #efcfb8aa;animation:rg 2.8s ease-out infinite}
+.sl2 em{font:italic 17px "Cormorant Garamond"}
+@keyframes br{50%{transform:scale(1.06)}}
+@keyframes rg{from{transform:scale(.92);opacity:.9}to{transform:scale(1.8);opacity:0}}
+@keyframes bl{50%{opacity:.25}}
+#cover.open .sl2{animation:none;transform:scale(1.6);opacity:0}
+.ct2,.cn2,.tp2{position:absolute;left:0;right:0;z-index:7;text-align:center;transition:opacity .6s}
+.ct2{top:calc(8vh + env(safe-area-inset-top,0px));color:#e8c79a;font-size:12px;letter-spacing:.3em}
+.ct2 b{display:block;font:400 34px "Noto Serif Devanagari",serif;color:#f6e3c8;margin-top:6px;letter-spacing:0}
+.tp2{top:calc(50% + 72px);font-size:11px;letter-spacing:.3em;color:#e8c79a;animation:bl 2s infinite}
+.cn2{bottom:calc(7vh + env(safe-area-inset-bottom,0px));font:italic 24px "Cormorant Garamond";color:#f0d9bd}
+.cn2 span{display:block;font:400 12px Jost;letter-spacing:.22em;color:#e8c79a;margin-top:4px;font-style:normal}
+#cover.open .ct2,#cover.open .cn2,#cover.open .tp2{opacity:0;animation:none}
+
+/* Top Floral Toran & Ambient */
+.tg{
+  position:absolute;top:0;left:0;right:0;height:34px;z-index:20;pointer-events:none;
+  background:linear-gradient(#7a5a3a,#7a5a3a) 0 13px/100% 1px no-repeat,
+             radial-gradient(circle,#8c1d3b 4px,#c4405e 5px,transparent 6px) 0 8px/22px 24px repeat-x,
+             radial-gradient(circle,#f4b6c4 3px,transparent 4px) 11px 14px/22px 24px repeat-x,
+             radial-gradient(ellipse 5px 2.4px at 50% 50%,#6a8f5a 99%,transparent) 5px 4px/22px 24px repeat-x;
+}
+.cf{position:absolute;width:64px;height:64px;top:30px;opacity:.95;pointer-events:none;animation:sw 9s ease-in-out infinite alternate}
+.cf.l{left:-14px}.cf.r{right:-14px;animation-delay:-4s;transform:scaleX(-1)}
+footer .cf{top:auto;bottom:40px}
+@keyframes sw{to{rotate:14deg}}
+.bd{position:absolute;z-index:15;pointer-events:none;width:26px;animation:fy 16s linear infinite}
+.bd path{animation:fp .5s ease-in-out infinite alternate;transform-origin:center}
+@keyframes fy{from{transform:translate(-40px,0)}to{transform:translate(110vw,-60px)}}
+@keyframes fp{to{transform:scaleY(.4)}}
+
+/* Hero Arch Frame */
+.fr{
+  position:relative;margin:24px 4px 0;padding:46px 16px 34px;
+  border:1px solid #c9a96a;border-radius:190px 190px 18px 18px;
+  background:linear-gradient(#fffdfb,#f9ebe4);
+  box-shadow:0 14px 40px #7a133022,inset 0 0 0 6px #fffdfb,inset 0 0 0 7px #e3cfa8;
+}
+.rz{position:absolute;width:70px;height:70px}
+.rz.a{left:-18px;bottom:-18px}
+.rz.b{right:-18px;bottom:-18px;transform:scaleX(-1)}
+.rz.c{width:46px;height:46px;left:50%;top:-22px;margin-left:-23px}
+.names{font-family:"Pinyon Script",cursive;font-size:clamp(42px,12vw,56px);line-height:1.1;color:var(--wine);margin:8px 0}
+.names small{display:block;font:italic 18px "Cormorant Garamond";color:var(--gold);margin:2px 0}
+.quote{font:italic 24px/1.3 "Cormorant Garamond";color:var(--wine)}
+
+/* Save the Date & Countdown */
+.torn{
+  background:#fff;padding:26px 14px;
+  clip-path:polygon(0 4%,5% 0,12% 3%,20% 0,30% 3%,42% 0,55% 3%,68% 0,80% 3%,92% 0,100% 3%,100% 97%,92% 100%,80% 97%,68% 100%,55% 97%,42% 100%,30% 97%,20% 100%,12% 97%,5% 100%,0 96%);
+  box-shadow:0 0 0 1px var(--soft);
+}
+.roll{
+  margin:18px auto 4px;
+  background:linear-gradient(#a82a4a,var(--wine) 50%,#6a1430);
+  color:#f9e3b8;overflow:hidden;height:46px;border-radius:24px;
+  transition:height 1.2s var(--ease),border-radius 1.2s;
+  cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 10px 22px #8c1d3b40;
+}
+.roll.open{height:150px;border-radius:6px;cursor:default}
+.roll .t{font-size:11px;letter-spacing:.3em}.roll.open .t{display:none}
+.roll .d{display:none;font:400 36px/1.15 "Cormorant Garamond"}.roll.open .d{display:block;animation:fd 1.4s}
+@keyframes fd{from{opacity:0}}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:26px 0}
+.cd div{background:#fff;border:1px solid #f0e2d4;border-radius:14px;padding:14px 0 10px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;box-shadow:0 6px 18px #5a2a3a14}
+.cd b{display:block;font:400 32px "Cormorant Garamond";color:var(--wine);letter-spacing:0}
+.gar{height:34px;margin:30px -22px;background:radial-gradient(circle at 50% 40%,#f2a30f 7px,#e0780a 8px,transparent 9px) 0 0/26px 34px repeat-x,radial-gradient(circle at 50% 75%,#d33 3px,transparent 4px) 13px 0/26px 34px repeat-x;mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+
+/* Timeline */
+.day.dv{font-family:"Noto Serif Devanagari",serif;font-style:normal;font-size:22px;color:var(--gold);margin:30px 0 6px}
+.ev{display:grid;grid-template-columns:62px 1fr;gap:16px;text-align:left;align-items:center;padding:18px 0;border-bottom:1px solid var(--soft)}
+.ev .ic{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;font-size:28px;box-shadow:inset 0 0 0 1px #0000000d}
+.ev h3{font-size:23px;margin:0;color:var(--ink);line-height:1.1}
+.ev p{margin:3px 0 0;font-size:13px;color:#7a6468}
+.ev b{font-weight:400;color:var(--wine)}
+
+/* Dress Code Carousel */
+.sl{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -22px;scrollbar-width:none}.sl::-webkit-scrollbar{display:none}
+.sl>div{flex:0 0 100%;scroll-snap-align:center;padding:0 22px}
+.rack{background:linear-gradient(#fffdfb,#fbece6);border:1px solid #f0dccf;border-radius:20px;padding:22px 14px;box-shadow:0 10px 30px #5a2a3a14}
+.rack svg{width:100%;height:auto;max-width:330px}
+.dm{color:var(--gold);letter-spacing:.3em;font-size:12px}
+.fn{font:400 15px Jost;letter-spacing:.32em;color:var(--wine);margin:6px 0 2px}
+.dtm{font:italic 17px "Cormorant Garamond";margin:4px 0 6px;color:#6d595d}
+.wm{font-size:13px;line-height:1.6;margin:8px 4px;color:#5d494d}
+.wm span{display:block;font-size:10px;letter-spacing:.3em;color:var(--gold)}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:14px}
+.dots i{width:7px;height:7px;border-radius:50%;background:#d9c8b8;transition:.4s}
+.dots i.on{background:var(--wine);width:22px;border-radius:5px}
+
+/* RSVP Card */
+.rsvp-card{
+  background:linear-gradient(#fffdfb,#f9ebe4);
+  border:1px solid #c9a96a88;
+  border-radius:18px;
+  padding:28px 20px;
+  box-shadow:0 10px 28px #7a133014,inset 0 0 0 5px #fffdfb,inset 0 0 0 6px #e3cfa8;
+  margin:10px auto 0;
+}
+.rsvp-names{font-family:"Cormorant Garamond",serif;font-size:21px;line-height:1.65;color:var(--ink);margin:0}
+.rsvp-sub{font:italic 17px "Cormorant Garamond",serif;color:var(--wine);margin:4px 0 16px}
+.rsvp-contacts{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:8px}
+
+/* Polaroids */
+.ph{flex:0 0 78%;scroll-snap-align:center;background:#fff;padding:12px 12px 44px;box-shadow:0 10px 26px #0002;transform:rotate(-2deg);margin:0 8px;position:relative}
+.ph:nth-child(even){transform:rotate(2deg)}
+.ph label{display:grid;place-items:center;aspect-ratio:4/5;background:var(--soft);cursor:pointer;color:var(--gold);font-size:13px;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph input{display:none}
+.ph span{position:absolute;bottom:16px;left:0;right:0;font:italic 18px "Cormorant Garamond";color:var(--ink)}
+.ph small{position:absolute;bottom:5px;left:0;right:0;font:400 9px Jost;letter-spacing:.2em;color:var(--gold)}
+
+/* Footer & Toast */
+footer{padding:50px 20px 110px}
+.social-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin:10px 0 6px}
+#mus{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;width:48px;height:48px;border-radius:50%;border:0;background:var(--wine);color:#fff;font-size:18px;box-shadow:0 6px 16px #0004;cursor:pointer}
+.pt{position:fixed;top:-30px;z-index:30;pointer-events:none;animation:fl linear infinite;opacity:.8}
+@keyframes fl{to{transform:translate3d(40px,112vh,0) rotate(540deg)}}
+#toast{
+  position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));
+  transform:translate(-50%,20px);
+  background:var(--wine-deep);color:#f9e3b8;
+  padding:10px 20px;border-radius:30px;font-size:12px;letter-spacing:.14em;
+  opacity:0;pointer-events:none;z-index:80;
+  box-shadow:0 8px 24px #0005;
+  transition:opacity .3s var(--ease),transform .3s var(--ease);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media print{#cover,#mus,.pt,.tap2,#toast{display:none!important}.rv{opacity:1;transform:none}.sl{flex-wrap:wrap}.sl>div{flex:1 1 45%}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}section{break-inside:avoid}}
+</style>
+</head>
+<body class="lock">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="rs" viewBox="-50 -50 100 100">
+      <circle r="30" fill="#7a1330"/>
+      <g fill="none" stroke="#c4405e" stroke-width="4"><circle r="22"/><circle r="14"/><path d="M-8 0q8-8 16 0M0-6q6 6 0 12"/></g>
+      <circle r="5" fill="#c4405e"/>
+      <g fill="#5b7f4a"><ellipse cx="-40" cy="16" rx="16" ry="6" transform="rotate(-25 -40 16)"/><ellipse cx="40" cy="16" rx="16" ry="6" transform="rotate(25 40 16)"/></g>
+    </symbol>
+    <symbol id="ig-icon" viewBox="0 0 24 24">
+      <rect x="2.5" y="2.5" width="19" height="19" rx="5"/>
+      <circle cx="12" cy="12" r="4.2"/>
+      <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- Cover Envelope -->
+<div id="cover" onclick="openEnv()">
+  <div class="lt2"></div>
+  <div class="fl l"></div><div class="fl r"></div><div class="fl b"></div><div class="fl t"></div>
+  <svg class="xl" viewBox="0 0 100 100" preserveAspectRatio="none">
+    <path d="M0 0L50 50L100 0M0 100L50 50L100 100" fill="none" stroke="#e8b66a" stroke-opacity=".45" stroke-width="1" vector-effect="non-scaling-stroke"/>
+  </svg>
+  <div class="ct2"><span>॥ श्री गणेशाय नमः ॥</span><b>शुभ विवाह</b></div>
+  <div class="sl2"><span>A</span><em>&amp;</em><span>A</span></div>
+  <div class="tp2">TAP THE SEAL TO OPEN</div>
+  <div class="cn2">Ayush (Mayank) &amp; Apoorva<span>@TheAyoorStory · #TheAyoorStory</span></div>
+</div>
+
+<!-- Top Floral Garland & Birds -->
+<div class="tg"></div>
+<svg class="bd" style="top:70px;animation-delay:-0s;animation-duration:17s" viewBox="0 0 26 12"><path d="M1 8q6-9 12 0q6-9 12 0" fill="none" stroke="#7a1330" stroke-width="2" stroke-linecap="round"/></svg>
+<svg class="bd" style="top:120px;animation-delay:-6s;animation-duration:21s" viewBox="0 0 26 12"><path d="M1 8q6-9 12 0q6-9 12 0" fill="none" stroke="#7a1330" stroke-width="2" stroke-linecap="round"/></svg>
+<svg class="bd" style="top:95px;animation-delay:-11s;animation-duration:14s" viewBox="0 0 26 12"><path d="M1 8q6-9 12 0q6-9 12 0" fill="none" stroke="#7a1330" stroke-width="2" stroke-linecap="round"/></svg>
+
+<!-- Hero Section -->
+<section class="rv" style="padding-top:64px;position:relative">
+  <svg class="cf l"><use href="#rs"/></svg>
+  <svg class="cf r"><use href="#rs"/></svg>
+  <div class="eyebrow">Together with their families</div>
+  <div class="fr">
+    <svg class="rz a"><use href="#rs"/></svg>
+    <svg class="rz b"><use href="#rs"/></svg>
+    <svg class="rz c"><use href="#rs"/></svg>
+    <div class="eyebrow">Wedding Invitation</div>
+    <button type="button" class="tag-pill" onclick="copyTag()" title="Tap to copy wedding hashtag">
+      <i>✦</i> #TheAyoorStory <i>✦</i>
+    </button>
+    <div class="serif" style="font-size:22px;color:var(--gold);margin:2px 0 14px">18 – 19 · January · 2027</div>
+    <h1 class="names serif">Ayush<small>weds</small>Apoorva</h1>
+    <div class="dv" style="font-size:17px;color:var(--gold)">आयुष (मयंक) ♥ अपूर्वा</div>
+    <svg viewBox="0 0 200 96" style="width:170px;margin:14px auto 0;display:block" aria-label="Pair of swans">
+      <g fill="#f6e3e8" opacity=".9"><ellipse cx="100" cy="86" rx="70" ry="5"/></g>
+      <g id="sw1">
+        <path d="M96 66q22-8 14-36q-3-14-18-12" fill="none" stroke="#c9a96a" stroke-width="10" stroke-linecap="round"/>
+        <path d="M96 66q22-8 14-36q-3-14-18-12" fill="none" stroke="#fffaf4" stroke-width="7" stroke-linecap="round"/>
+        <path d="M66 72q-10-22 26-20q18 4 10 22q-18 10-36-2z" fill="#fffaf4" stroke="#c9a96a" stroke-width="1.5"/>
+        <path d="M90 19l-9 3 9 3z" fill="#e8873a"/>
+        <circle cx="93" cy="19" r="1.3" fill="#3b2a2e"/>
+      </g>
+      <use href="#sw1" transform="translate(200 0) scale(-1 1)"/>
+      <path d="M100 22q-7-10-1-14q4-2 1 4q5-6 1-4 6 4-1 14z" fill="#c4405e" transform="translate(0 -2)"/>
+    </svg>
+    <p class="quote" style="margin-top:22px">Two souls,<br>one destiny.</p>
+    <p style="font-size:14px;line-height:1.8;color:#6d595d">हृदयांश आयुष (मयंक) &amp; हृदयवल्लिका अपूर्वा<br>invite you to bless their union and celebrate with them.</p>
+  </div>
+  <div style="font-size:12px;letter-spacing:.2em;color:var(--gold);margin-top:24px">SCROLL ↓</div>
+</section>
+
+<!-- Save the Date -->
+<section class="rv" id="std">
+  <div class="torn">
+    <div class="eyebrow">Mark your calendar</div>
+    <h2 style="margin-bottom:4px">Save the Date</h2>
+    <div class="roll" id="roll" onclick="this.classList.add('open')">
+      <span class="t">TAP TO UNROLL</span>
+      <div class="d">18 – 19 January 2027<br><span style="font-size:16px;letter-spacing:.2em">KOTA · RAJASTHAN</span></div>
+    </div>
+  </div>
+  <div class="cd" id="cd"></div>
+  <div class="gar"></div>
+  <a class="btn" href="#" onclick="cal();return false">Add to Calendar</a>
+</section>
+
+<!-- Wedding Programme -->
+<section class="rv">
+  <div class="eyebrow">The celebrations</div>
+  <h2>Wedding Programme</h2>
+  <div id="tl"></div>
+</section>
+
+<!-- Dress Code -->
+<section class="rv">
+  <div class="eyebrow">What to wear</div>
+  <h2>Dress Code</h2>
+  <div class="sl" id="sl"></div>
+  <div class="dots" id="dots"></div>
+  <p style="font-size:13px;font-style:italic;margin-top:22px;color:#7a6468">For all other functions, ladies please coordinate with these shades.</p>
+</section>
+
+<!-- Main Venue -->
+<section class="rv">
+  <div class="eyebrow">Wedding Venue</div>
+  <h2>Yashoda Palace</h2>
+  <p style="line-height:1.8">Ganeshpal, Bundi Road<br>Kota, Rajasthan</p>
+  <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Yashoda+Palace+Ganeshpal+Bundi+Road+Kota+Rajasthan">Get Directions</a>
+  <button type="button" class="btn o" onclick="cpa(this, 'Yashoda Palace, Ganeshpal, Bundi Road, Kota, Rajasthan')">Copy Address</button>
+</section>
+
+<!-- Nikasi Venue -->
+<section class="rv">
+  <div class="eyebrow">Nikasi Venue</div>
+  <h2>Shanti Sadan</h2>
+  <p style="line-height:1.8">140, Shrinath Nagar<br>Kunhadi, Kota, Rajasthan</p>
+  <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/VrBEEYWtCdtZ6ueR6">Get Directions</a>
+  <button type="button" class="btn o" onclick="cpa(this, 'Shanti Sadan, 140, Shrinath Nagar, Kunhadi, Kota, Rajasthan')">Copy Address</button>
+</section>
+
+<!-- RSVP -->
+<section class="rv">
+  <div class="eyebrow">With Warm Regards</div>
+  <h2>RSVP</h2>
+  <div class="rsvp-card">
+    <p class="rsvp-names">
+      Shrimati Kanta Devi Jain<br>
+      Chetan Kumar Jain &amp; Bharti Jain<br>
+      Yash Jain &amp; Saksham Jain Harsora
+    </p>
+    <p class="rsvp-sub">(Jaisthal Wale)</p>
+    <div class="eyebrow" style="margin-bottom:8px">Contact</div>
+    <div class="rsvp-contacts">
+      <a class="btn o" href="tel:+919571279797">+91 95712 79797</a>
+      <a class="btn o" href="tel:+919314274720">+91 93142 74720</a>
+    </div>
+  </div>
+</section>
+
+<!-- Photo Moments -->
+<section class="rv">
+  <div class="eyebrow">Share the love · #TheAyoorStory</div>
+  <h2>Moments to Treasure</h2>
+  <div class="sl" id="ph" style="padding:10px 0 20px"></div>
+  <p style="font-size:13px;color:#7a6468;margin:4px 0 12px">Tap a frame to preview a photo, then tag us on Instagram!</p>
+  <a class="ig-pill" href="https://www.instagram.com/theayoorstory/" target="_blank" rel="noopener">
+    <svg><use href="#ig-icon"/></svg> Follow &amp; Tag @TheAyoorStory
+  </a>
+</section>
+
+<!-- Footer -->
+<footer class="rv" style="position:relative">
+  <svg class="cf l"><use href="#rs"/></svg>
+  <svg class="cf r"><use href="#rs"/></svg>
+  <div class="eyebrow">With love &amp; blessings</div>
+  <h2 style="margin:10px 0 6px">Ayush ♥ Apoorva</h2>
+  <div class="social-row">
+    <button type="button" class="tag-pill" onclick="copyTag()" title="Tap to copy hashtag"><i>✦</i> #TheAyoorStory</button>
+    <a class="ig-pill" href="https://www.instagram.com/theayoorstory/" target="_blank" rel="noopener">
+      <svg><use href="#ig-icon"/></svg> @TheAyoorStory
+    </a>
+  </div>
+  <div class="dv" style="color:var(--gold);margin-top:10px">॥ शुभ विवाह ॥</div>
+</footer>
+
+<button type="button" id="mus" onclick="mu()" aria-label="Music">♪</button>
+<div id="toast"></div>
+
+<script>
+var $=function(i){return document.getElementById(i)};
+
+function showToast(msg){
+  var t=$("toast");
+  t.textContent=msg;
+  t.classList.add("show");
+  clearTimeout(t._tm);
+  t._tm=setTimeout(function(){t.classList.remove("show")},2200);
+}
+
+function copyText(txt,onDone){
+  function fb(){
+    var a=document.createElement("textarea");
+    a.value=txt;document.body.appendChild(a);a.select();
+    try{document.execCommand("copy")}catch(e){}
+    a.remove();if(onDone)onDone();
+  }
+  try{navigator.clipboard.writeText(txt).then(onDone,fb)}catch(e){fb()}
+}
+
+function copyTag(){
+  copyText("#TheAyoorStory",function(){showToast("Copied #TheAyoorStory ✓")});
+}
+
+/* Programme Timeline */
+var F=[
+  ["Lagan & Tel Vinayak Sthapana","🪔","#fdf0d5","12:30 PM"],
+  ["Mangal Kalash","🏺","#fbe6dc","1:30 PM"],
+  ["Haldi Carnival","🌼","#ffe9bd","2:30 PM"],
+  ["Nikasi","🐎","#e1eedc","7:00 PM"],
+  ["Aavabhagat & Teen Chowk","🙏","#eee3d9","8:30 AM"],
+  ["Mayra","🎁","#fbe2e8","9:30 AM"],
+  ["Panigrahan Sanskar","🔥","#fbdfc6","1:00 PM"],
+  ["Ashirwad & Swagat Milan","✨","#e8dcea","4:30 PM"]
+];
+var HN=["लग्न एवं तेल विनायक स्थापना","मंगल कलश (बासन)","हल्दी (कार्निवल)","निकासी","आवभगत एवं तीन चौक","मायरा","पाणिग्रहण संस्कार","आशीर्वाद एवं स्वागत मिलन"],
+    HT=["दोपहर 12.30 बजे","दोपहर 1.30 बजे","दोपहर 2.30 बजे","सायं 7.00 बजे","प्रातः 8.30 बजे","प्रातः 9.30 बजे","दोपहर 1.00 बजे","सायं 4.30 बजे"];
+var D=[
+  ["सोमवार, 18 जनवरी 2027","Monday, 18 January 2027",0],
+  ["मंगलवार, 19 जनवरी 2027","Tuesday, 19 January 2027",4]
+];
+$("tl").innerHTML=D.map(function(d){
+  var h='<div class="day dv">'+d[0]+'</div><div class="eyebrow" style="margin-bottom:6px">'+d[1]+'</div>';
+  for(var k=d[2];k<d[2]+4;k++){
+    var e=F[k];
+    h+='<div class="ev"><div class="ic" style="background:'+e[2]+'">'+e[1]+'</div><div><h3>'+e[0]+'</h3><p class="dv" style="color:var(--wine);font-size:15px">'+HN[k]+'</p><p><b>'+e[3]+'</b> · '+HT[k]+'<br>'+(k==3?"Shanti Sadan, Kunhadi, Kota":"Yashoda Palace, Kota")+'</p></div></div>';
+  }
+  return h;
+}).join("");
+
+/* Dress Code SVG Illustrations */
+function sh(h,p){var n=parseInt(h.slice(1),16),f=function(v){return Math.max(0,Math.min(255,Math.round(p>0?v+(255-v)*p:v*(1+p))))};return "#"+((1<<24)+(f(n>>16)<<16)+(f(n>>8&255)<<8)+f(n&255)).toString(16).slice(1)}
+var gi=0;
+function gar(t,c,x){
+  var id="gr"+(gi++),l=sh(c,.3),d=sh(c,-.32),f='fill="url(#'+id+')" stroke="'+d+'" stroke-width=".8"',gd='stroke="#e8c36a" fill="none" stroke-linecap="round"',
+  o='<defs><linearGradient id="'+id+'" x1="0" x2="1"><stop offset="0" stop-color="'+d+'"/><stop offset=".45" stop-color="'+l+'"/><stop offset="1" stop-color="'+d+'"/></linearGradient></defs><path d="M'+x+' 24v10M'+(x-17)+' 46L'+x+' 34l17 12" fill="none" stroke="#b48a4a" stroke-width="2.4" stroke-linecap="round"/>';
+  if(t=="g")o+='<path '+f+' d="M'+(x-10)+' 46h20l2 22 24 86q-26 8-52 0l24-86z"/><path d="M'+(x-27)+' 150q27 8 54 0" '+gd+' stroke-width="3"/><path d="M'+(x-9)+' 56h18M'+(x-9)+' 62h18" '+gd+' stroke-width="1.6"/><path d="M'+(x-6)+' 70l-15 82M'+x+' 70v88M'+(x+6)+' 70l15 82" stroke="'+d+'" stroke-width=".8" opacity=".5"/>';
+  else if(t=="a")o+='<path '+f+' d="M'+(x-9)+' 46h18l3 22q20 36 16 84q-28 8-56 0q-4-48 16-84z"/><path d="M'+(x-9)+' 46l-17 32 6 4 15-22M'+(x+9)+' 46l17 32-6 4-15-22" '+f+'/><path d="M'+(x-22)+' 146q22 7 44 0" '+gd+' stroke-width="3"/><path d="M'+(x-10)+' 74q10 8 20 0" '+gd+' stroke-width="1.6"/>';
+  else if(t=="r")o+='<path d="M'+(x-10)+' 46h20l2 18h-24z" fill="'+sh(c,.55)+'" stroke="'+d+'" stroke-width=".8"/><path '+f+' d="M'+(x-12)+' 64h24l9 92h-42z"/><path d="M'+(x-12)+' 64l32 90" '+gd+' stroke-width="3"/><path d="M'+(x-6)+' 64l4 92M'+(x+2)+' 64l2 92" stroke="'+d+'" stroke-width=".8" opacity=".5"/><path d="M'+(x-21)+' 154h42" '+gd+' stroke-width="3"/>';
+  else if(t=="l")o+='<path d="M'+(x-10)+' 46h20l2 22h-24z" fill="'+sh(c,.5)+'" stroke="'+d+'" stroke-width=".8"/><path '+f+' d="M'+(x-12)+' 68h24l26 86q-38 9-76 0z"/><path d="M'+(x-31)+' 150q31 9 62 0" '+gd+' stroke-width="3"/><path d="M'+(x-12)+' 58q12 14 24 0" '+gd+' stroke-width="2"/><path d="M'+(x-14)+' 72q14 8 28 0" '+gd+' stroke-width="1.6"/>';
+  else if(t=="k")o+='<path '+f+' d="M'+(x-15)+' 46h30l14 12-4 22-8-6v64h-34v-64l-8 6-4-22z"/><path d="M'+x+' 48v66" stroke="'+d+'" stroke-width="1"/><g fill="#e8c36a"><circle cx="'+x+'" cy="58" r="1.6"/><circle cx="'+x+'" cy="70" r="1.6"/><circle cx="'+x+'" cy="82" r="1.6"/></g>';
+  else o+='<path '+f+' d="M'+(x-15)+' 46h30l14 12-4 24-8-6v82h-34v-82l-8 6-4-24z"/><path d="M'+(x-5)+' 46l5 10 5-10" '+gd+' stroke-width="1.6"/><g fill="#e8c36a"><circle cx="'+x+'" cy="60" r="1.8"/><circle cx="'+x+'" cy="74" r="1.8"/><circle cx="'+x+'" cy="88" r="1.8"/><circle cx="'+x+'" cy="102" r="1.8"/></g><path d="M'+(x-17)+' 156h34" '+gd+' stroke-width="2"/>';
+  return o;
+}
+function rack(a){var X=[58,123,187,248];return '<svg viewBox="0 0 300 192"><ellipse cx="150" cy="184" rx="125" ry="5" fill="#0002"/><path d="M18 178V70Q18 4 150 4Q282 4 282 70V178" fill="none" stroke="#b48a4a" stroke-width="3.5"/><path d="M150 4V-1M30 24h240" stroke="#b48a4a" stroke-width="3"/><circle cx="150" cy="2" r="3.5" fill="#b48a4a"/><path d="M10 180h280" stroke="#b48a4a" stroke-width="4" stroke-linecap="round"/><circle cx="18" cy="178" r="4" fill="#d9a93c"/><circle cx="282" cy="178" r="4" fill="#d9a93c"/>'+a.map(function(g,i){return gar(g[0],g[1],X[i])}).join("")+'</svg>'}
+var DC=[
+  ["HALDI CARNIVAL","हल्दी (कार्निवल)","Monday, 18 January 2027 · 2:30 PM",[["l","#ffb690"],["r","#ffc9a8"],["k","#f4ede0"],["s","#efe6d2"]],"Soft peach lehengas, anarkalis or suits in chiffon & georgette","Off-white kurta sets or sherwanis. Couple: Off-white + Peach"],
+  ["NIKASI","निकासी","Monday, 18 January 2027 · 7:00 PM",[["l","#2f7a4f"],["r","#245f3e"],["k","#1a1a1a"],["s","#0f0f0f"]],"Emerald or bottle-green lehengas, sarees or gowns","Black sherwanis, bandhgalas or kurta with jacket"],
+  ["AAVABHAGAT","आवभगत","Tuesday, 19 January 2027 · 8:30 AM",[["r","#b9a393"],["l","#c9b8a8"],["g","#a8917f"],["a","#b9a393"]],"Champagne taupe sarees, lehengas or suits",""],
+  ["ASHIRWAD & RECEPTION","आशीर्वाद एवं स्वागत मिलन","Tuesday, 19 January 2027 · 4:30 PM",[["l","#3b1a3a"],["r","#4d2450"],["g","#2e1230"],["a","#3b1a3a"]],"Midnight aubergine sarees, gowns or lehengas",""]
+];
+$("sl").innerHTML=DC.map(function(d){
+  return '<div><div class="rack"><div class="dm">— ◆ —</div><div class="fn">'+d[0]+'</div><div class="dv" style="font-size:14px;color:var(--gold)">'+d[1]+'</div><div class="dtm">'+d[2]+'</div>'+rack(d[3])+'<p class="wm"><span>WOMEN</span>'+d[4]+'</p>'+(d[5]?'<p class="wm"><span>MEN</span>'+d[5]+'</p>':'')+'</div></div>';
+}).join("");
+$("dots").innerHTML=DC.map(function(){return "<i></i>"}).join("");
+function dt(){var i=Math.round($("sl").scrollLeft/$("sl").clientWidth);[].forEach.call($("dots").children,function(e,k){e.className=k==i?"on":""})}$("sl").addEventListener("scroll",dt);dt();
+
+/* Polaroids */
+$("ph").innerHTML=["Together","Family","Forever"].map(function(c){
+  return '<div class="ph"><label>+ Add photo<input type="file" accept="image/*" onchange="pv(this)"></label><span>'+c+'</span><small>@TheAyoorStory · #TheAyoorStory</small></div>';
+}).join("");
+function pv(i){var f=i.files[0];if(!f)return;var r=new FileReader();r.onload=function(){var l=i.parentNode;l.innerHTML='<img src="'+r.result+'">';l.appendChild(i)};r.readAsDataURL(f)}
+
+/* Envelope & Countdown */
+function openEnv(){var c=$("cover");if(c.classList.contains("open"))return;c.classList.add("open");setTimeout(function(){c.classList.add("gone");document.body.classList.remove("lock")},3000)}
+var T=new Date("2027-01-19T13:00:00+05:30");
+function tick(){var d=Math.max(0,T-new Date());$("cd").innerHTML=[["Days",d/864e5],["Hours",d/36e5%24],["Mins",d/6e4%60],["Secs",d/1e3%60]].map(function(x){return "<div><b>"+Math.floor(x[1])+"</b>"+x[0]+"</div>"}).join("")}
+tick();setInterval(tick,1000);
+
+/* Calendar & Copy Address */
+function cal(){window.open("https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent("Wedding of Ayush & Apoorva (#TheAyoorStory)")+"&dates=20270118T070000Z/20270119T110000Z&location="+encodeURIComponent("Yashoda Palace, Ganeshpal, Bundi Road, Kota, Rajasthan"),"_blank")}
+function cpa(btn,addr){
+  copyText(addr,function(){
+    btn.textContent="Copied ✓";
+    showToast("Address copied ✓");
+    setTimeout(function(){btn.textContent="Copy Address"},1800);
+  });
+}
+
+/* Ambient Music */
+var au,pl=0,tm;
+function mu(){
+  var b=$("mus");
+  if(pl){clearInterval(tm);au.close();pl=0;b.textContent="♪";return}
+  au=new(window.AudioContext||window.webkitAudioContext)();
+  var o=au.createOscillator(),f=au.createBiquadFilter(),g=au.createGain(),d=au.createOscillator(),g2=au.createGain();
+  o.type="sawtooth";f.type="lowpass";f.frequency.value=1100;f.Q.value=6;g.gain.value=.05;
+  d.type="sine";d.frequency.value=146.8;g2.gain.value=.05;
+  o.connect(f);f.connect(g);g.connect(au.destination);d.connect(g2);g2.connect(au.destination);
+  o.start();d.start();
+  var N=[293.7,329.6,370,440,370,329.6,293.7,329.6,370,329.6,293.7,220],i=0;
+  tm=setInterval(function(){o.frequency.setTargetAtTime(N[i++%N.length],au.currentTime,.12)},900);
+  pl=1;b.textContent="❚❚";
+}
+
+/* Scroll Reveal & Falling Petals */
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting)x.target.classList.add("in")})},{threshold:.12});
+[].forEach.call(document.querySelectorAll(".rv"),function(e){io.observe(e)});
+for(var i=0;i<16;i++){
+  var p=document.createElement("div");p.className="pt";
+  p.textContent=["🌸","🌺","🌸"][i%3];
+  p.style.left=Math.random()*100+"%";
+  p.style.fontSize=(8+Math.random()*7)+"px";
+  p.style.animationDuration=(10+Math.random()*9)+"s";
+  p.style.animationDelay=(-Math.random()*14)+"s";
+  document.body.appendChild(p);
+}
+</script>
+</body>
+</html>
